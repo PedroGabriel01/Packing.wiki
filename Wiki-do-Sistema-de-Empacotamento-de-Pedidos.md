@@ -1,5 +1,3 @@
-# Wiki do Sistema de Empacotamento de Pedidos
-
 ## Visão Geral
 O Sistema de Empacotamento de Pedidos é uma aplicação que calcula a forma mais eficiente de empacotar produtos em caixas padrão, considerando as dimensões dos produtos e permitindo sua rotação para otimização do espaço. O sistema também inclui um mecanismo básico de autenticação JWT.
 
