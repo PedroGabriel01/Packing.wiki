@@ -54,7 +54,7 @@ O sistema possui um usuário padrão para demonstração:
 - `POST /api/auth/login` - Realiza login e retorna token JWT
 
 ### Empacotamento
-- `POST /api/packing/calculate` - Recebe uma lista de pedidos e retorna o empacotamento calculado
+- `POST /api/package` - Recebe uma lista de pedidos e retorna o empacotamento calculado
 
 ## Exemplo de Uso
 
@@ -109,14 +109,3 @@ O sistema utiliza um algoritmo de empacotamento tridimensional que:
 ## Casos Especiais
 - Se um produto não couber em nenhuma das caixas disponíveis, o pedido será retornado com `"caixas": []`
 - Produtos podem ser rotacionados em qualquer eixo para melhor aproveitamento do espaço
-
-## Contribuição
-Para contribuir com o projeto, siga os passos:
-1. Faça um fork do repositório
-2. Crie uma branch para sua feature (`git checkout -b feature/awesome-feature`)
-3. Commit suas mudanças (`git commit -am 'Add some awesome feature'`)
-4. Push para a branch (`git push origin feature/awesome-feature`)
-5. Abra um Pull Request
-
-## Licença
-[MIT](https://choosealicense.com/licenses/mit/)
