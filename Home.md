@@ -58,6 +58,10 @@ O sistema possui um usuário padrão para demonstração:
 A documentação completa da API está disponível via Swagger UI após iniciar a aplicação:
 [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
 
+## Exemplos Completos
+Para visualizar todos os exemplos de empacotamento com imagens 3D, acesse:
+[Ver Exemplos Detalhados](/exemplos)
+
 ## Algoritmo de Empacotamento
 O sistema implementa um algoritmo de empacotamento tridimensional baseado em First-Fit Decreasing (FFD) com otimizações espaciais. O processo opera da seguinte forma:
 1. Pré-processamento:
