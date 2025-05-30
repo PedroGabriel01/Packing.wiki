@@ -262,7 +262,7 @@ O sistema possui um usuário padrão para demonstração:
 ]
 ```
 ### Resposta do Empacotamento 3
-````json
+```json
 [
     {
         "pedido_id": "6",
@@ -332,7 +332,203 @@ O sistema possui um usuário padrão para demonstração:
 ![Screenshot 2025-05-29 215659](https://github.com/user-attachments/assets/9277474f-a868-4aaa-9298-55385f8c5cf7)
 
 ### Requisição de Empacotamento 4
+```json
+[
+    {
+        "pedido_id": 11,
+        "produtos": [
+            {
+                "produto_id": "Controle Xbox",
+                "dimensoes": {
+                    "altura": 10,
+                    "largura": 15,
+                    "comprimento": 10
+                }
+            },
+            {
+                "produto_id": "Carregador",
+                "dimensoes": {
+                    "altura": 3,
+                    "largura": 8,
+                    "comprimento": 8
+                }
+            },
+            {
+                "produto_id": "Microfone",
+                "dimensoes": {
+                    "altura": 25,
+                    "largura": 10,
+                    "comprimento": 10
+                }
+            },
+            {
+                "produto_id": "Notebook",
+                "dimensoes": {
+                    "altura": 2,
+                    "largura": 35,
+                    "comprimento": 25
+                }
+            },
+            {
+                "produto_id": "PS5",
+                "dimensoes": {
+                    "altura": 40,
+                    "largura": 10,
+                    "comprimento": 25
+                }
+            },
+            {
+                "produto_id": "Volante",
+                "dimensoes": {
+                    "altura": 40,
+                    "largura": 30,
+                    "comprimento": 30
+                }
+            },
+            {
+                "produto_id": "Volante",
+                "dimensoes": {
+                    "altura": 40,
+                    "largura": 30,
+                    "comprimento": 30
+                }
+            },
+            {
+                "produto_id": "Webcam",
+                "dimensoes": {
+                    "altura": 7,
+                    "largura": 10,
+                    "comprimento": 5
+                }
+            }
+        ]
+    }
+]
+```
 ### Resposta do Empacotamento 4
+```json
+[
+    {
+        "pedido_id": "11",
+        "caixas": [
+            {
+                "produtos": [
+                    {
+                        "start": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "end": {
+                            "x": 30,
+                            "y": 40,
+                            "z": 30
+                        },
+                        "produto_id": "Volante"
+                    },
+                    {
+                        "start": {
+                            "x": 0,
+                            "y": 40,
+                            "z": 0
+                        },
+                        "end": {
+                            "x": 30,
+                            "y": 80,
+                            "z": 30
+                        },
+                        "produto_id": "Volante"
+                    },
+                    {
+                        "start": {
+                            "x": 30,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "end": {
+                            "x": 40,
+                            "y": 40,
+                            "z": 25
+                        },
+                        "produto_id": "PS5"
+                    },
+                    {
+                        "start": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 30
+                        },
+                        "end": {
+                            "x": 10,
+                            "y": 25,
+                            "z": 40
+                        },
+                        "produto_id": "Microfone"
+                    },
+                    {
+                        "start": {
+                            "x": 0,
+                            "y": 25,
+                            "z": 30
+                        },
+                        "end": {
+                            "x": 15,
+                            "y": 35,
+                            "z": 40
+                        },
+                        "produto_id": "Controle Xbox"
+                    },
+                    {
+                        "start": {
+                            "x": 0,
+                            "y": 35,
+                            "z": 30
+                        },
+                        "end": {
+                            "x": 10,
+                            "y": 42,
+                            "z": 35
+                        },
+                        "produto_id": "Webcam"
+                    },
+                    {
+                        "start": {
+                            "x": 0,
+                            "y": 42,
+                            "z": 30
+                        },
+                        "end": {
+                            "x": 8,
+                            "y": 45,
+                            "z": 38
+                        },
+                        "produto_id": "Carregador"
+                    }
+                ],
+                "caixa_id": "Caixa 2"
+            },
+            {
+                "produtos": [
+                    {
+                        "start": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "end": {
+                            "x": 35,
+                            "y": 2,
+                            "z": 25
+                        },
+                        "produto_id": "Notebook"
+                    }
+                ],
+                "caixa_id": "Caixa 1"
+            }
+        ]
+    }
+]
+```
 ### Visualização da Resposta 4
 ![Screenshot 2025-05-29 220421](https://github.com/user-attachments/assets/c539f7be-b3ff-45f6-b6b6-dd2bf02c817e)
 
