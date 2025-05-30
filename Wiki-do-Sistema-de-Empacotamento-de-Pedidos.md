@@ -216,7 +216,7 @@ O sistema possui um usuário padrão para demonstração:
     }
 ]
 ```
-### Resposta do Empacotamento 2
+### Visualização da Resposta 2
 ![Screenshot 2025-05-29 215350](https://github.com/user-attachments/assets/fe39a2cb-b478-4afc-a1b6-7b02171770c6)
 
 ### Requisição de Empacotamento 3
@@ -328,17 +328,17 @@ O sistema possui um usuário padrão para demonstração:
     }
 ]
 ```
-### Resposta do Empacotamento 3
+### Visualização da Resposta 3
 ![Screenshot 2025-05-29 215659](https://github.com/user-attachments/assets/9277474f-a868-4aaa-9298-55385f8c5cf7)
 
 ### Requisição de Empacotamento 4
 ### Resposta do Empacotamento 4
-### Resposta do Empacotamento 4
+### Visualização da Resposta 4
 ![Screenshot 2025-05-29 220421](https://github.com/user-attachments/assets/c539f7be-b3ff-45f6-b6b6-dd2bf02c817e)
 
 ### Requisição de Empacotamento 5
 ### Resposta do Empacotamento 5
-### Resposta do Empacotamento 5
+### Visualização da Resposta 5
 ![Screenshot 2025-05-29 220904](https://github.com/user-attachments/assets/83236933-19a2-493d-8ba0-da074976ce46)
 
 ## Documentação API
