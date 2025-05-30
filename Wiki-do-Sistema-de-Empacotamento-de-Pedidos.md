@@ -68,7 +68,7 @@ O sistema possui um usuário padrão para demonstração:
   }
 ]
 ```
-![Screenshot 2025-05-29 215304](https://github.com/user-attachments/assets/427e74f1-bddc-4186-9897-7d262b6ece03)
+
 ### Resposta do Empacotamento
 ```json
 {
@@ -91,6 +91,7 @@ O sistema possui um usuário padrão para demonstração:
     }
   ]
 }
+![Screenshot 2025-05-29 215304](https://github.com/user-attachments/assets/427e74f1-bddc-4186-9897-7d262b6ece03)
 ```
 
 ## Documentação API
