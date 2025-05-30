@@ -60,7 +60,7 @@ A documentação completa da API está disponível via Swagger UI após iniciar 
 
 ## Exemplos Completos
 Para visualizar todos os exemplos de empacotamento com imagens 3D, acesse:
-[Ver Exemplos Detalhados](/exemplos)
+[Ver Exemplos Detalhados](/Examples)
 
 ## Algoritmo de Empacotamento
 O sistema implementa um algoritmo de empacotamento tridimensional baseado em First-Fit Decreasing (FFD) com otimizações espaciais. O processo opera da seguinte forma:
