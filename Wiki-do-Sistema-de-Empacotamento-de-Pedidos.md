@@ -386,14 +386,6 @@ O sistema possui um usuário padrão para demonstração:
                 }
             },
             {
-                "produto_id": "Volante",
-                "dimensoes": {
-                    "altura": 40,
-                    "largura": 30,
-                    "comprimento": 30
-                }
-            },
-            {
                 "produto_id": "Webcam",
                 "dimensoes": {
                     "altura": 7,
@@ -433,21 +425,8 @@ O sistema possui um usuário padrão para demonstração:
                             "z": 0
                         },
                         "end": {
-                            "x": 30,
+                            "x": 10,
                             "y": 80,
-                            "z": 30
-                        },
-                        "produto_id": "Volante"
-                    },
-                    {
-                        "start": {
-                            "x": 30,
-                            "y": 0,
-                            "z": 0
-                        },
-                        "end": {
-                            "x": 40,
-                            "y": 40,
                             "z": 25
                         },
                         "produto_id": "PS5"
@@ -464,6 +443,19 @@ O sistema possui um usuário padrão para demonstração:
                             "z": 40
                         },
                         "produto_id": "Microfone"
+                    },
+                    {
+                        "start": {
+                            "x": 10,
+                            "y": 40,
+                            "z": 0
+                        },
+                        "end": {
+                            "x": 45,
+                            "y": 42,
+                            "z": 25
+                        },
+                        "produto_id": "Notebook"
                     },
                     {
                         "start": {
@@ -495,35 +487,17 @@ O sistema possui um usuário padrão para demonstração:
                         "start": {
                             "x": 0,
                             "y": 42,
-                            "z": 30
+                            "z": 25
                         },
                         "end": {
                             "x": 8,
                             "y": 45,
-                            "z": 38
+                            "z": 33
                         },
                         "produto_id": "Carregador"
                     }
                 ],
                 "caixa_id": "Caixa 2"
-            },
-            {
-                "produtos": [
-                    {
-                        "start": {
-                            "x": 0,
-                            "y": 0,
-                            "z": 0
-                        },
-                        "end": {
-                            "x": 35,
-                            "y": 2,
-                            "z": 25
-                        },
-                        "produto_id": "Notebook"
-                    }
-                ],
-                "caixa_id": "Caixa 1"
             }
         ]
     }
