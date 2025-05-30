@@ -759,9 +759,16 @@ A documentação completa da API está disponível via Swagger UI após iniciar 
 [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
 
 ## Algoritmo de Empacotamento
-O sistema utiliza um algoritmo de empacotamento tridimensional que:
-1. Ordena os produtos por volume (maior para menor)
-2. Tenta encaixar cada produto nas caixas disponíveis, considerando todas as rotações possíveis
+O sistema implementa um algoritmo de empacotamento tridimensional baseado em First-Fit Decreasing (FFD) com otimizações espaciais. O processo opera da seguinte forma:
+1. Pré-processamento:
+    - Calcula o volume de cada produto (altura × largura × profundidade)
+    - Ordena os produtos em ordem decrescente de volume (maior para menor)
+    - Ordena as caixas disponíveis por volume crescente (menor para maior)
+2. Fase de Empacotamento:
+    - Para cada produto, testa todas as 6 rotações possíveis (permutações das dimensões)
+    - Verifica o posicionamento usando um sistema de coordenadas 3D que:
+        - Mapeia o espaço ocupado na caixa atual
+        - Mapeia o espaço ocupado na caixa atual
 3. Seleciona a caixa que melhor aproveita o espaço disponível
 4. Para pedidos com produtos que não cabem em nenhuma caixa, retorna lista vazia de caixas
 
