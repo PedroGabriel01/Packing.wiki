@@ -126,7 +126,7 @@ O sistema possui um usuário padrão para demonstração:
 ```
 
 ### Visualização da Resposta 1
-![Screenshot 2025-05-29 215304](https://github.com/user-attachments/assets/427e74f1-bddc-4186-9897-7d262b6ece03)
+![image](https://github.com/user-attachments/assets/9dffdfaa-a2fe-4a56-980c-66188544d3ad)
 
 ### Requisição de Empacotamento 2
 ```json
