@@ -768,10 +768,13 @@ O sistema implementa um algoritmo de empacotamento tridimensional baseado em Fir
     - Para cada produto, testa todas as 6 rotações possíveis (permutações das dimensões)
     - Verifica o posicionamento usando um sistema de coordenadas 3D que:
         - Mapeia o espaço ocupado na caixa atual
-        - Mapeia o espaço ocupado na caixa atual
-3. Seleciona a caixa que melhor aproveita o espaço disponível
-4. Para pedidos com produtos que não cabem em nenhuma caixa, retorna lista vazia de caixas
-
-## Casos Especiais
-- Se um produto não couber em nenhuma das caixas disponíveis, o pedido será retornado com `"caixas": []`
-- Produtos podem ser rotacionados em qualquer eixo para melhor aproveitamento do espaço
+        - Detecta colisões com produtos já posicionados
+    - Se encontrar espaço livre sem colisões, fixa o produto nessa posição e rotação
+    - Caso contrário, desloca o produto nas três dimensões até encontrar espaço válido
+3. Seleção de Caixa:
+    - Tenta primeiro a menor caixa disponível que possa conter o maior produto
+    - Se esgotarem as posições possíveis, testa a próxima caixa maior
+    - Para produtos que excedem todas as caixas, marca como "não empacotável"
+4. Saída
+    - Retorna as coordenadas exatas (start/end) de cada produto em sua caixa
+    - Para itens não empacotáveis, retorna array vazio de caixas
