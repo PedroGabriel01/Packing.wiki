@@ -589,7 +589,7 @@ O sistema possui um usuário padrão para demonstração:
 ]
 ```
 ### Resposta do Empacotamento 5
-´´´json
+```json
 [
   {
     "pedido_id": "11",
@@ -729,7 +729,7 @@ O sistema possui um usuário padrão para demonstração:
     ]
   }
 ]
-´´´
+```
 ### Visualização da Resposta 5
 ![Screenshot 2025-05-29 220904](https://github.com/user-attachments/assets/83236933-19a2-493d-8ba0-da074976ce46)
 
